@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#06131d">
+<title>Tideheart — a lamplighter’s errand</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #03090b;
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: none;
+    touch-action: none;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Tideheart: a hand-painted point and click adventure. A lamplighter stands on a night beach beside a huge beached star-whale. Click the glass eye, the wind-up socket, the driftwood locker, or the dream vent. Pick up items and use them to wake the whale."></canvas>
+<p id="status" role="status" aria-live="polite">Tideheart. A lamplighter’s errand.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
