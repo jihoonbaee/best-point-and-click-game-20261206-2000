@@ -1,8 +1,8 @@
 # Tideheart
 
 [![Best Point and Click Game](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![Leaderboard rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/hatch/pointclick-v1/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![Reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/hatch/pointclick-v1/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![Leaderboard rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/jihoonbaee/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![Reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/jihoonbaee/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
 
 **A lamplighter’s errand on a moonlit shore.**
 
